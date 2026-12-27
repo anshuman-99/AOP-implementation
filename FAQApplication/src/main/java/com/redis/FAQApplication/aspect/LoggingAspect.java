@@ -14,6 +14,8 @@ public class LoggingAspect {
     private Logger logger= LoggerFactory.getLogger(LoggingAspect.class);
 
     @Before("execution(* com.redis.FAQApplication.FAQController.getFaqById(..))")
+    //@Before("execution(* com.redis.FAQApplication.FAQController.*(..))")
+    //@Before("execution(* com.redis.FAQApplication.*.*(..))")
     public void logBeforeMethod(){
         logger.info("Before method execution...");
     }
